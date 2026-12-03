@@ -496,12 +496,12 @@ TỔNG DOANH THU
 
 <div class="kpi-value">
 
-322M
+322.97K
 
 </div>
 
 <div>
-+15% tháng này
+Q1/2019 (tháng 1–3)
 </div>
 
 <i class="fas fa-dollar-sign kpi-icon"></i>
@@ -527,7 +527,7 @@ TỔNG HÓA ĐƠN
 </div>
 
 <div>
-612 HIGH SALES
+TB 322.97 / hoá đơn
 </div>
 
 <i class="fas fa-shopping-cart kpi-icon"></i>
@@ -548,12 +548,12 @@ KHÁCH HÀNG MEMBER
 
 <div class="kpi-value">
 
-65%
+56.5%
 
 </div>
 
 <div>
-Khách hàng thân thiết
+565 / 1.000 hoá đơn
 </div>
 
 <i class="fas fa-users kpi-icon"></i>
@@ -568,18 +568,18 @@ Khách hàng thân thiết
 
 <div class="kpi-title">
 
-ETL STATUS
+LỢI NHUẬN GỘP
 
 </div>
 
 <div class="kpi-value">
 
-SUCCESS
+15.38K
 
 </div>
 
 <div>
-Last update: 10:30 PM
+Gross income, biên 4.76%
 </div>
 
 <i class="fas fa-database kpi-icon"></i>
@@ -713,23 +713,23 @@ Doanh thu theo Tháng
 <ul>
 
 <li>
-Yangon là chi nhánh có doanh thu cao nhất.
+Naypyitaw (chi nhánh Giza) có doanh thu cao nhất: 110,569, cao hơn Yangon và Mandalay khoảng 4,370.
 </li>
 
 <li>
-Health and beauty là dòng sản phẩm bán chạy nhất.
+Food and beverages có doanh thu cao nhất (56,145); Health and beauty thấp nhất (49,194).
 </li>
 
 <li>
-Khách hàng Member chiếm 65% tổng giao dịch.
+Khách hàng Member chiếm 56.5% số hoá đơn nhưng tạo ra 58.7% doanh thu.
 </li>
 
 <li>
-Cash là phương thức thanh toán phổ biến nhất.
+Ewallet (345 giao dịch) và Cash (344) gần như ngang nhau; Credit card ít nhất (311).
 </li>
 
 <li>
-Doanh thu tăng mạnh từ tháng 4 → tháng 6.
+Tháng 2 có doanh thu thấp nhất (97,219), giảm 16.4% so với tháng 1, rồi phục hồi ở tháng 3.
 </li>
 
 </ul>
@@ -767,11 +767,11 @@ Số lượng bán
 </th>
 
 <th>
-Profit
+Lợi nhuận gộp
 </th>
 
 <th>
-Trạng thái
+Hạng
 </th>
 
 </tr>
@@ -783,26 +783,56 @@ Trạng thái
 <tr>
 
 <td>
-Health and beauty
+Food and beverages
 </td>
 
 <td>
-102 triệu
+56,144.84
 </td>
 
 <td>
-450
+952
 </td>
 
 <td>
-30 triệu
+2,673.56
 </td>
 
 <td>
 
 <span class="badge badge-success badge-custom">
 
-HOT
+#1
+
+</span>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+Sports and travel
+</td>
+
+<td>
+55,122.83
+</td>
+
+<td>
+920
+</td>
+
+<td>
+2,624.90
+</td>
+
+<td>
+
+<span class="badge badge-info badge-custom">
+
+#2
 
 </span>
 
@@ -817,52 +847,22 @@ Electronic accessories
 </td>
 
 <td>
-90 triệu
+54,337.53
 </td>
 
 <td>
-390
+971
 </td>
 
 <td>
-26 triệu
-</td>
-
-<td>
-
-<span class="badge badge-info badge-custom">
-
-TRENDING
-
-</span>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td>
-Food and beverages
-</td>
-
-<td>
-70 triệu
-</td>
-
-<td>
-310
-</td>
-
-<td>
-20 triệu
+2,587.50
 </td>
 
 <td>
 
 <span class="badge badge-warning badge-custom">
 
-NORMAL
+#3
 
 </span>
 
@@ -944,7 +944,7 @@ ETL SUCCESS
 
 <div class="etl-card bg-warning">
 
-LAST UPDATE : 10:30 PM
+DỮ LIỆU: 01–03/2019
 
 </div>
 
@@ -994,9 +994,9 @@ type:'bar',
 
 data:{
 labels:[
+'Naypyitaw',
 'Yangon',
-'Mandalay',
-'Naypyitaw'
+'Mandalay'
 ],
 
 datasets:[{
@@ -1004,9 +1004,9 @@ datasets:[{
 label:'Doanh thu',
 
 data:[
-120,
-95,
-80
+110568.71,
+106200.37,
+106197.67
 ],
 
 backgroundColor:[
@@ -1028,12 +1028,9 @@ type:'line',
 
 data:{
 labels:[
-'T1',
-'T2',
-'T3',
-'T4',
-'T5',
-'T6'
+'T1/2019',
+'T2/2019',
+'T3/2019'
 ],
 
 datasets:[{
@@ -1041,12 +1038,9 @@ datasets:[{
 label:'Doanh thu',
 
 data:[
-20,
-35,
-40,
-50,
-70,
-90
+116291.87,
+97219.37,
+109455.51
 ],
 
 borderColor:'#38bdf8',
@@ -1055,9 +1049,15 @@ backgroundColor:'rgba(56,189,248,0.2)',
 
 fill:true,
 
-tension:0.4
+tension:0.2
 
 }]
+},
+
+options:{
+scales:{
+y:{ beginAtZero:true }
+}
 }
 });
 
@@ -1070,26 +1070,32 @@ type:'doughnut',
 
 data:{
 labels:[
-'Health & Beauty',
-'Electronic',
-'Food',
-'Fashion'
+'Food and beverages',
+'Sports and travel',
+'Electronic accessories',
+'Fashion accessories',
+'Home and lifestyle',
+'Health and beauty'
 ],
 
 datasets:[{
 
 data:[
-35,
-25,
-20,
-20
+56144.84,
+55122.83,
+54337.53,
+54305.89,
+53861.91,
+49193.74
 ],
 
 backgroundColor:[
 '#38bdf8',
 '#22c55e',
 '#f97316',
-'#ef4444'
+'#ef4444',
+'#8b5cf6',
+'#eab308'
 ]
 
 }]
@@ -1101,23 +1107,25 @@ backgroundColor:[
 new Chart(
 document.getElementById('customerChart'),
 {
-type:'pie',
+type:'bar',
 
 data:{
 labels:[
 'Member',
 'Normal',
-'Male',
-'Female'
+'Nữ',
+'Nam'
 ],
 
 datasets:[{
 
+label:'Số hoá đơn',
+
 data:[
-40,
-20,
-20,
-20
+565,
+435,
+571,
+429
 ],
 
 backgroundColor:[
@@ -1140,19 +1148,19 @@ type:'bar',
 
 data:{
 labels:[
-'Cash',
 'Ewallet',
-'Credit Card'
+'Cash',
+'Credit card'
 ],
 
 datasets:[{
 
-label:'Payment',
+label:'Số giao dịch',
 
 data:[
-50,
-35,
-15
+345,
+344,
+311
 ],
 
 backgroundColor:[
@@ -1200,11 +1208,23 @@ Sales
 <tr>
 
 <td>
+Naypyitaw
+</td>
+
+<td>
+110,568.71
+</td>
+
+</tr>
+
+<tr>
+
+<td>
 Yangon
 </td>
 
 <td>
-120 triệu
+106,200.37
 </td>
 
 </tr>
@@ -1216,19 +1236,7 @@ Mandalay
 </td>
 
 <td>
-95 triệu
-</td>
-
-</tr>
-
-<tr>
-
-<td>
-Naypyitaw
-</td>
-
-<td>
-80 triệu
+106,197.67
 </td>
 
 </tr>
